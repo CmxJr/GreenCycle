@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:title="Home"
+        android:icon="@drawable/home"/>
+
+    <item
+        android:id="@+id/webViewLocations"
+        android:title="Locations"
+        android:icon="@drawable/baseline_location_on_24"/>
+
+    <item
+        android:id="@+id/waste_guide"
+        android:title="Guide"
+        android:icon="@drawable/guide"/>
+
+    <item
+        android:id="@+id/calculator"
+        android:title="Calculator"
+        android:icon="@drawable/c02"/>
+
+  
+</menu>
